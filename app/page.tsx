@@ -257,11 +257,6 @@ export default function Home() {
               onLoadedMetadata={handleVideoReady}
               aria-label={`视频片段 ${current.clip.id}`}
             />
-            <div className="video-badge">原视频 · {current.clip.id}</div>
-            <div className="video-caption">
-              <strong>{formatStart(current.clip.start)}</strong>
-              <span>{current.clip.distance.toFixed(0)} m · {current.clip.file.replace("_video_d_logm.mp4", "")}</span>
-            </div>
           </div>
         </div>
 

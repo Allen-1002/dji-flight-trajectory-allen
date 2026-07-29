@@ -36,16 +36,13 @@ h1 { margin: 2px 0 0; font-size: clamp(28px, 4vw, 42px); line-height: 1.12; lett
 .map-shell, .video-shell { position: relative; min-width: 0; }
 .map-shell { border-right: 1px solid var(--border); }
 #flight-map { width: 100%; height: 100%; min-height: 520px; background: #dce9f2; }
-.map-hud, .video-badge, .video-caption, .map-link { position: absolute; z-index: 500; border: 1px solid var(--border); background: rgba(255,255,255,.92); backdrop-filter: blur(14px); }
+.map-hud, .map-link { position: absolute; z-index: 500; border: 1px solid var(--border); background: rgba(255,255,255,.92); backdrop-filter: blur(14px); }
 .map-hud { left: 58px; top: 16px; display: grid; min-width: 190px; padding: 10px 13px; border-radius: 12px; pointer-events: none; }
 .map-hud strong { font-size: 18px; font-variant-numeric: tabular-nums; }
 .map-hud span { color: var(--muted); font-size: 12px; }
 .map-link { right: 14px; bottom: 28px; padding: 7px 11px; border-radius: 999px; color: var(--foreground); text-decoration: none; }
 .video-shell { display: grid; min-height: 520px; overflow: hidden; background: #07090d; }
 .video-shell video { width: 100%; height: 100%; max-height: 620px; object-fit: contain; background: #07090d; }
-.video-badge { left: 14px; top: 14px; padding: 6px 10px; border-radius: 999px; color: #111827; font-size: 12px; }
-.video-caption { left: 14px; right: 14px; bottom: 14px; display: grid; padding: 10px 12px; border-radius: 12px; color: #111827; }
-.video-caption span { overflow: hidden; color: #5d6678; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
 
 .control-panel { padding: 15px 18px 18px; }
 .playback-row { display: flex; align-items: center; gap: 10px; }
@@ -97,7 +94,6 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
   .clip-list { grid-template-columns: repeat(2, 1fr); }
   .metrics { grid-template-columns: 1fr; }
   .metrics > div + div { border-left: 0; border-top: 1px solid var(--border); }
-  .video-caption { left: 8px; right: 8px; bottom: 8px; }
 }
 
 @media (prefers-color-scheme: dark) {
